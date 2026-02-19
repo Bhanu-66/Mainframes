@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tirumala Bhanu Sankara Reddy - Portfolio</title>
+    <link rel="stylesheet" href="Portfolio.css">
+</head>
+<body>
+<header>
+    <h1>Tirumala Bhanu Sankara Reddy</h1>
+    <p>Java Full-Stack Developer</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<!-- HOME SECTION -->
+<div id="home" class="container">
+    <h2 class="section-title">About Me</h2>
+    <p>
+        I am Tirumala Bhanu Sankara Reddy, a passionate Java Full-Stack Developer with hands-on experience in building intelligent systems, deep learning models, backend development, and web applications. I enjoy solving real-world problems using data and AI.
+    </p>
+
+    <h2 class="section-title">Skills</h2>
+    <div class="skills-box">
+        <strong>Programming:</strong> Java, Python, OOP, Core Java, Spring Boot, Hibernate, JDBC<br><br>
+        <strong>Web Development:</strong> HTML5, CSS3, JavaScript, Bootstrap, React Basics<br><br>
+        <!-- <strong>Machine Learning:</strong> CNN, Random Forest, TensorFlow, Keras, NumPy, Pandas<br><br> -->
+        <strong>Tools:</strong> Eclipse, IntelliJ, VS Code, Postman, Maven, GitHub<br><br>
+        <strong>Soft Skills:</strong> Time management, teamwork, adaptability
+    </div>
+</div>
+
+<!-- PROJECTS SECTION -->
+<div id="projects" class="container">
+    <h2 class="section-title">Projects</h2>
+
+    <div class="project-card">
+        <h3>AI-Powered Crop Disease Detection Using CNN</h3>
+        <p>
+            Developed a deep learning model using Convolutional Neural Networks for detecting crop diseases with high accuracy using Keras and TensorFlow.
+        </p>
+    </div>
+
+    <div class="project-card">
+        <h3>Automatic Gender Detection on Twitter</h3>
+        <p>
+            Implemented a Random Forest-based machine learning model to classify gender from Twitter text data using Python, Scikit-learn, NumPy, and Pandas.
+        </p>
+    </div>
+
+    <div class="project-card">
+        <h3>Home Survey System (Full Stack)</h3>
+        <p>
+            Built a complete web application using Spring Boot, Hibernate, and MySQL to manage household survey records with REST APIs and backend validation.
+        </p>
+    </div>
+</div>
+
+<!-- CONTACT SECTION -->
+<div id="contact" class="container">
+    <h2 class="section-title">Contact Me</h2>
+
+    <form id="contactForm">
+        <label>Name</label>
+        <input type="text" id="name">
+
+        <label>Email</label>
+        <input type="email" id="email">
+
+        <label>Message</label>
+        <textarea id="message" rows="5"></textarea>
+
+        <button type="button" onclick="validateForm()">Submit</button>
+    </form>
+</div>
+
+<footer>
+    © 2025 | Portfolio by Tirumala Bhanu Sankara Reddy
+</footer>
+
+<script src="Portfolio.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,112 @@
+.left-aligned {
+    text-align: left;
+}
+
+.right-aligned {
+    text-align: right;
+}
+
+.center-aligned {
+    text-align: center;
+}
+
+.justified {
+    text-align: justify;
+}
+/* color */
+.red-text {
+    color: rgb(196, 19, 19);
+}
+
+
+.blue-text {
+    color: blue;
+}
+
+.green-text {
+    color: green;
+}
+
+.no-decoration {
+    text-decoration: none;
+}
+
+.underline-decoration {
+    text-decoration: underline;
+}
+
+.overline-decoration {
+    text-decoration: overline;
+}
+
+.line-through-decoration {
+    text-decoration: line-through;
+}
+
+@keyframes blink {
+    0% { opacity: 1; }
+    50% { opacity: 0; }
+    100% { opacity: 1; }
+}
+
+.blinking-text {
+    animation: blink 1s infinite;
+}
+
+
+/* text-shadow */
+.shadow1 {
+    text-shadow: 2px 2px 4px rgba(200, 9, 9, 0.5);
+}
+
+.shadow2 {
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.shadow3 {
+    text-shadow: 2px 2px 16px rgba(0, 0, 0, 0.5);
+}
+
+
+ /* word-spacing */
+.normal {
+    word-spacing: normal;
+}
+
+.wide {
+    word-spacing: 10px;
+}
+
+.narrow {
+    word-spacing: 2px;
+}
+.normal {
+    white-space: normal;
+}
+
+.nowrap {
+    white-space: nowrap;
+}
+
+.pre {
+    white-space: pre;
+}
+
+.pre-line {
+    white-space: pre-line;
+}
+
+.pre-wrap {
+    white-space: pre-wrap;
+}
+
+
+/* word-wrapping */
+.wrapper {
+    width: 500px; 
+    margin: 0 auto; 
+}
+
+p {
+    word-wrap: break-word;
+}

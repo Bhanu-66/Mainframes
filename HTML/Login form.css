@@ -1,0 +1,22 @@
+body{
+	background-color: lightgreen;
+	
+	margin:10%;
+}
+button:hover{
+	height:50px;
+	width: 90px;
+	text-decoration: none;
+	gap: 20px;
+}
+a{
+	height:50px;
+	width: 100px;
+	text-decoration: none;
+}
+div{
+	display: flex;
+	justify-content:center;
+	gap:20px;
+	text-justify:distribute;
+}

@@ -1,0 +1,79 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f5f7fa;
+    color: #333;
+}
+
+header {
+    background: #1a73e8;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    background: #0f4c97;
+}
+nav a {
+    padding: 14px 20px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+nav a:hover { background: #083b74; }
+
+.container { width: 90%; margin: auto; padding: 25px 0; }
+
+.section-title {
+    font-size: 28px;
+    margin-bottom: 15px;
+    border-left: 5px solid #1a73e8;
+    padding-left: 10px;
+    border-radius: 10px;
+}
+
+.skills-box, .project-card {
+    background: white;
+    padding: 18px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0px 3px 8px rgba(0,0,0,0.1);
+}
+
+.project-card h3 { margin: 0; }
+
+form {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+button {
+    padding: 10px 20px;
+    background: #1a73e8;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+button:hover { background: #0f4c97; }
+
+footer {
+    background: #1a73e8;
+    padding: 15px;
+    margin-top: 30px;
+    text-align: center;
+    color: white;
+}

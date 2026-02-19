@@ -1,0 +1,32 @@
+/*Universal selector*/
+*{
+   color:red;
+}
+/*Element selector*/
+p{
+	color:blue;
+}
+/*class selector*/
+.btn1{
+	color:orange;
+	background-color: black;
+}
+/*attribute selector*/
+button[koty]{
+  color:darkblue;
+  background-color:yellow;
+  font-size:50px;
+}
+h1,p,button{
+	background-color: black;
+}
+h2,p{
+  background-color:lightgray;
+
+}
+div p{
+	background-color: red;
+}
+.not{
+	font-size:70px;
+}

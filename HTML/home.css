@@ -1,0 +1,101 @@
+.bro{
+	background-color:black;
+	padding: 10px;
+	justify-content: space-between;
+	display:flex;
+	text-decoration: none;
+	color:white;
+	gap: 25px;
+	   }
+
+.nav-right{
+       display: flex;
+       justify-content: center;
+       gap:25px;
+	list-style: none;
+	color:white;
+	height:20px ;
+	padding: 20px;
+	   }
+
+a{
+	text-decoration: none;
+}
+.search-container{
+	width: 100px;
+	padding:10px 20px;
+}
+#Jobs{
+	padding:30px
+}
+
+details{
+    width: 200px;
+    font-family: Arial, Helvetica, sans-serif;
+    background: gray;
+    border-radius: 5px;
+    padding: 10px;
+    cursor: pointer;
+  }
+
+  summary {
+    list-style: none;
+    font-weight: bold;
+    position: relative;
+    flex-direction: row;
+  }
+
+  summary::after {
+    content: "▼";
+    position: absolute;
+    right: 0;
+  }
+
+  ul {
+    margin-top: 10px;
+    padding-left: 15px;
+  }
+
+  li {
+    margin: 5px 0;
+  }
+  .move-down{
+	display: flex;
+	flex-direction: column;
+	padding: 0px;
+	text-align: center;
+  }
+.flow{
+  display: flex;
+  gap:10px
+}
+.flow1{
+  display: flex;
+  gap:10px;
+}
+.flow2{
+  display: flex;
+  gap:10px;
+}
+.flow3{
+  display: flex;
+  gap:10px;
+}
+.flow4{
+  display: flex;
+  gap:10px;
+}
+.flow5{
+  display: flex;
+  gap:10px;
+}
+  footer {
+  height: 30px;
+  background-color: black;
+  color: white;
+  text-align: center;
+  height: 50px;
+  margin-bottom: 30px;
+  padding-bottom: none;
+}
+  

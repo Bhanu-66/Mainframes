@@ -1,0 +1,24 @@
+/*class selector*/
+.internal{
+	color:blueviolet;
+      background-color: rebeccapurple;
+      margin-left: 20%;
+}
+/*element selector*/
+body{
+	background-color: aquamarine;
+}
+/*Universal selector*/
+*{
+	text-align: center;
+}
+/*id selector*/
+#name{
+	background-color: green;
+	color:red;
+	padding: 10px;
+}
+h1,p,button{
+	justify-content: center;
+	font-family: Arial, Helvetica, sans-serif;
+}

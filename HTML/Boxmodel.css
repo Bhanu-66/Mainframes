@@ -1,0 +1,19 @@
+.container{
+	width: 800px;
+	margin: 0 auto;
+	border:2px solid black;
+	padding: 20px;
+	justify-content: center;
+	align-items: center;
+	text-align: center;
+	display: flex;
+	gap: 5px;
+	box-sizing: border-box;
+}
+.box{
+     width: 223px;
+     height:150px;
+     background-color: aqua;
+     box-sizing: border-box;
+
+}

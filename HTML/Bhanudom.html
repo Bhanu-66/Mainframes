@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Document</title>
+	
+</head>
+<body>
+	<div>
+       <h1 id="one">Use state</h1>
+
+		<ul class="menu-item">
+		<li>Apple</li>
+		<li>Banana</li>
+		</ul>
+	
+	</div>
+	<script>
+		let b=document.getElementById("one");
+		b.innerText="Welcome";
+		console.log(b);
+		let c=document.querySelectorAll(".menu-item li");
+		for(let i=0;i<c.length;i++){
+			c[i].style.color="blue";
+			console.log(c[i]);
+		}
+		
+	 </script>
+</body>
+</html>

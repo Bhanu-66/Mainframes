@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Signup Form</title>
+</head>
+<body>
+  <h2>Signup Form</h2>
+  <form onsubmit="return validateSignup()">
+    <label>First Name:</label>
+    <input type="text" id="fname"><br><br>
+
+    <label>Last Name:</label>
+    <input type="text" id="lname"><br><br>
+
+    <label>Password:</label>
+    <input type="password" id="password"><br><br>
+
+    <label>Re-enter Password:</label>
+    <input type="password" id="repassword"><br><br>
+
+    <label>Email:</label>
+    <input type="text" id="email"><br><br>
+
+    <input type="submit" value="Sign Up">
+    <p id="error" style="color:red;"></p>
+  </form>
+
+  <script>
+    function validateSignup() {
+      const fname = document.getElementById("fname").value.trim();
+      const lname = document.getElementById("lname").value.trim();
+      const password = document.getElementById("password").value;
+      const repassword = document.getElementById("repassword").value;
+      const email = document.getElementById("email").value.trim();
+      const error = document.getElementById("error");
+
+      if (!fname || !lname || !password || !repassword || !email) {
+        error.textContent = "All fields are required.";
+        return false;
+      }
+
+      if (password.length < 6) {
+        error.textContent = "Password must be at least 6 characters.";
+        return false;
+      }
+
+      if (password !== repassword) {
+        error.textContent = "Passwords do not match.";
+        return false;
+      }
+
+      const emailPattern = /^[a-zA-Z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,4}$/;
+      if (!emailPattern.test(email)) {
+        error.textContent = "Enter a valid email address.";
+        return false;
+      }
+
+      alert("Signup successful!");
+      return true;
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Document</title>
+</head>
+<body>
+	<div id="box"></div>
+	<p id="text"><b>COBOL</b></p>
+	 <button onclick="change()">click</button>
+	 <div id="msg"></div>
+	<script >
+        let data=document.getElementById(box).innerHTML;
+	 console.log(data)
+        function change(){
+		document.getElementById("msg").innerHTML= "<b>Button clicked</b>";
+	 }
+	</script>
+</body>
+</html>

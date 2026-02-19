@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login Page</title>
+  <link rel="stylesheet" href="Login form.css">
+  <link rel="icon" type="image/png" href="Bhanu_11zon.png">
+</head>
+<body>
+  <center>
+    <h1>Welcome to SPOTIFY CLONE!</h1>
+    <form onsubmit="return validateLogin()">
+      <label>Username:</label>
+      <input type="text" id="email" placeholder="xyz@gmail.com" required><br><br>
+
+      <label>Password:</label>
+      <input type="password" id="password" placeholder="type here" required><br><br>
+
+      <button type="submit">Login</button>
+      <p id="error" style="color:red;"></p>
+    </form>
+
+    <br>
+    <div>
+      <button><a href="forgot.html">Forgot Password</a></button>
+      <button><a href="signup.html">Sign up</a></button>
+    </div>
+  </center>
+
+  <script>
+    function validateLogin(){
+      const email = document.getElementById("email").value.trim();
+      const password = document.getElementById("password").value.trim();
+      const error = document.getElementById("error");
+
+      if (!email || !password) {
+        error.textContent = "All fields are required.";
+        return false;
+      }
+
+      const emailPattern = /^[a-zA-Z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,4}$/;
+      if (!emailPattern.test(email)) {
+        error.textContent = "Enter a valid email address.";
+        return false;
+      }
+
+      if (password.length < 6) {
+        error.textContent = "Password must be at least 6 characters.";
+        return false;
+      }
+
+      if (email !== "user@example.com" || password !== "password123") {
+        error.textContent = "Invalid email or password.";
+        return false;
+      }
+
+      error.textContent ="";
+      alert("Login successful!");
+      window.location.href = "Spotify.html"; 
+      return false; 
+    }
+  </script>
+</body>
+</html>
